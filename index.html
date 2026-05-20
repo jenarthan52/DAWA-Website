@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAWA</title>
+    <link rel="icon" type="image/x-icon" href="images/logo.ico">
+    <link rel="stylesheet" href="css/font-awesome.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/moblie.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom-script.js"></script>
+</head>
+<body>
+    <div class="container-fluid">
+        <!--Header section start here-->
+        <div class="header-section">
+            <nav class="navbar navbar-inverse custom-navbar">
+                <div class="container coustom-pd">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>                        
+                        </button>
+                        <a class="navbar-brand" href="javascript:;">
+                            <img src="images/logo.png">
+                        </a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="myNavbar">
+                        <ul class="nav navbar-nav navbar-right">
+                            <li><a href="#home">home</a></li>
+                            <li><a href="#feature">feature</a></li>
+                            <li><a href="#product">products</a></li>
+                            <li><a href="#blog">blog</a></li>
+                            <li class="dropdown">
+                                <a class="dropdown-toggle" data-toggle="dropdown" href="#">Pages<span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="javascript:;">Page 1-1</a></li>
+                                    <li><a href="javascript:;">Page 1-2</a></li>
+                                    <li><a href="javascript:;">Page 1-3</a></li>
+                                </ul>
+                            </li>                        
+                            <li><a href="#contacts">contacts</a></li>
+                            <li><a href="javascript:;"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+                            <button class="order-now-button">Order now</button>
+                        </ul>
+                        <!-- Order Modal -->
+                        <div id="orderModal" class="custom-modal">
+                            <div class="modal-content">
+                                <span class="close-modal">&times;</span>
+                                <h2>Place Your Order</h2>
+                                <hr>
+                                <form id="orderForm">
+                                    <div class="form-group">
+                                        <label>Full Name</label>
+                                        <input type="text" placeholder="Enter your name" class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Select Product</label>
+                                        <select class="form-input">
+                                            <option value="">-- Select Product --</option>
+                                            <option>MultiVitamin</option>
+                                            <option>Biotin Supplementation</option>
+                                            <option>Cider Vinegar</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="buy-button">Confirm Order</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!--Header section end here-->
+        <!--hero section start here-->
+        <div id="home" class="hero-section">
+            <div class="hero-bg">
+                <div class="container coustom-pd">
+                        <div class="row">
+                        <div class="col-sm-6">
+                            <div class="hero-content">
+                                <h1 class="hero-title">Build your perfect body</h1>
+                                <p class="hero-description">
+                                    Best Supplement dolor sit amet, id nec mod amet tanta setu ocurreret stet laboramus cuusurequi te ipsum
+                                </p>
+                                <button type="button" class="hero-button">Order Now</button>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="hero-media">
+                                <img src="images/supplements.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--hero section end here-->
+        <!--features section start here-->
+        <div class="features-section" id="feature">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="feature-box">
+                            <div class="feature-img"><img src="images/nutri.png" alt=""></div>
+                            <h2 class="feature-title">Ration Nutrition</h2>
+                            <p class="feature-text">Praesent vel rutrum purus. Nam dignissim vel dui eu risus duis dignissim dignissim. Suspen disse tempus..</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="feature-box">
+                            <img src="images/swim.png" alt="">
+                            <h2 class="feature-title">Fit Body Form</h2>
+                            <p class="feature-text">Praesent vel rutrum purus. Nam dignissim vel dui eu risus duis dignissim dignissim. Suspen disse tempus..</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="feature-box">
+                            <img src="images/leaf.png" alt="">
+                            <h2 class="feature-title">Energy Grow Up</h2>
+                            <p class="feature-text">Praesent vel rutrum purus. Nam dignissim vel dui eu risus duis dignissim dignissim. Suspen disse tempus..</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="feature-box">
+                            <img src="images/vitamins.png" alt="">
+                            <h2 class="feature-title">Vitamins</h2>
+                            <p class="feature-text">Praesent vel rutrum purus. Nam dignissim vel dui eu risus duis dignissim dignissim. Suspen disse tempus..</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="offer-section">
+                <div class="container custom-offer">
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <div class="offer-img">
+                                <img src="images/ad.png" alt="Protein" class="rotating-bottle">
+                            </div>
+                        </div>
+                        <div class="col-sm-8">
+                            <div class="offer-text">
+                                <p>Get Your Product Today</p>
+                                <h2>56% Off Onetime Offer</h2>
+                            </div>
+                        </div>
+                        <div class="col-sm-2">
+                            <div class="offer-btn">
+                                <button>Order now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="shop-by-section">
+                    <div class="category-header">
+                        <h2 class="category-header-title">Shop by Category</h2>
+                        <a href="javascript:;" class="category-link">See All Categories</a>
+                    </div>
+                    <div class="row">
+                        <!-- Category Item 1 -->
+                        <div class="col-md-2 col-sm-4 col-xs-6">
+                            <div class="category-card">
+                                <div class="category-card-box">
+                                    <img src="images/product-13.jpg" alt="Multivitamins" class="img-responsive">
+                                </div>
+                                <h4 class="category-card-name">Multivitamins</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-sm-4 col-xs-6">
+                            <div class="category-card">
+                                <div class="category-card-box">
+                                    <img src="images/product-4.jpg" alt="Mental Focus" class="img-responsive">
+                                </div>
+                                <h4 class="category-card-name">Mental Focus</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-sm-4 col-xs-6">
+                            <div class="category-card">
+                                <div class="category-card-box">
+                                    <img src="images/product-1.jpg" alt="Fat Burners" class="img-responsive">
+                                </div>
+                                <h4 class="category-card-name">Fat Burners</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-sm-4 col-xs-6">
+                            <div class="category-card">
+                                <div class="category-card-box">
+                                    <img src="images/product-15.jpg" alt="Energy Support" class="img-responsive">
+                                </div>
+                                <h4 class="category-card-name">Energy Support</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-sm-4 col-xs-6">
+                            <div class="category-card">
+                                <div class="category-card-box">
+                                    <img src="images/product-5.jpg" alt="Brain & Memory" class="img-responsive">
+                                </div>
+                                <h4 class="category-card-name">Brain & Memory Support</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-sm-4 col-xs-6">
+                            <div class="category-card">
+                                <div class="category-card-box">
+                                    <img src="images/product-16.jpg" alt="Bone Support" class="img-responsive">
+                                </div>
+                                <h4 class="category-card-name">Bone Support</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--features section end here-->
+        <!--Product section start here-->
+        <div class="container coustom-pd">
+            <div id="product" class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">Top Selling Products</h2>
+                    <p class="section-subtitle">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the.</p>
+                </div>
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-13.jpg" alt="BodyDynamix" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">BodyDynamix&trade; Slimvance...</h4>
+                                <div class="product-data">
+                                    <span class="price">$25.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-2.jpg" alt="Trace Minerals" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Trace&reg; Minerals Ionic ...</h4>
+                                <div class="product-data">
+                                    <span class="price">$100.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-6.jpg" alt="Multivitamin" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Multivitamin Energy &#38;#...</h4>
+                                <div class="product-data">
+                                    <span class="price">$65.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-4.jpg" alt="Probiotic" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Probiotic Complex - 50...</h4>
+                                <div class="product-data">
+                                    <span class="price">$15.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Product section end here-->
+        <!--supplement section start here-->
+        <div class="supplement-section">
+            <div class="row">
+                <div class="col-sm-6 rl-padding">
+                    <div class="supplement-box">
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <div class="supplement-content">
+                                    <h3 class="supplement-title">How Our <br> Supplement<br> Works</h3>
+                                    <p class="supplement-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form humour.</p>
+                                    <a href="javascript:;" class="supp-link">more services <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="video-icon">
+                                    <img class="close-btn" src="images/video.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="col-sm-6 rl-padding">
+                    <div class="supplement-img">                   
+                        <iframe id="youtubeVideo" width="100%" height="550" src="https://www.youtube.com/embed/hkaHHE0AbXo?si=SOxte9vE8wk3DEO1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:none; border:none;"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--supplement section end here-->
+        <!--our product section start here-->
+        <div class="container coustom-pd">
+            <div class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">Our Products</h2>
+                    <p class="section-subtitle">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the.</p>
+                </div>
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-13.jpg" alt="BodyDynamix" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">BodyDynamix&trade; Slimvance...</h4>
+                                <div class="product-data">
+                                    <span class="price">$25.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-16.jpg" alt="Alani Nu" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Alani Nu Balance Capsules</h4>
+                                <div class="product-data">
+                                    <span class="price">$59.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-2.jpg" alt="Trace Minerals" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Trace&reg; Minerals Ionic ...</h4>
+                                <div class="product-data">
+                                    <span class="price">$100.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-12.jpg" alt="Nutrition Apple" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Nutrition Apple Cider ...</h4>
+                                <div class="product-data">
+                                    <span class="price">$45.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-3.jpg" alt="Wheybolic" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Wheybolic&trade; - Girl Scou...</h4>
+                                <div class="product-data">
+                                    <span class="price">$45.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                        <i class="fa fa-star-o" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-6.jpg" alt="Multivitamin" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Multivitamin Energy &#38;#...</h4>
+                                <div class="product-data">
+                                    <span class="price">$65.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-4.jpg" alt="Probiotic" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Probiotic Complex - 50...</h4>
+                                <div class="product-data">
+                                    <span class="price">$15.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="product-card">
+                            <div class="product-card-img">
+                                <img src="images/product-5.jpg" alt="Optimum" class="img-responsive">
+                            </div>
+                            <div class="product-card-content">
+                                <h4 class="product-name">Optimum Nutrition Gold...</h4>
+                                <div class="product-data">
+                                    <span class="price">$45.00</span>
+                                    <div class="stars">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                                <a href="javascript:;" class="btn btn-add-cart">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--our product section end here-->
+        <!--FAQs section start here-->
+        <div class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Supplement FAQs</h2>
+                    <p class="section-subtitle">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the.</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-nav-side">
+                        <div class="faq-tab active" data-target="tab-multi">
+                            <img src="images/pill.png" alt="pills">
+                            <span class="icon">MultiVitamin</span> 
+                        </div>
+                        <div class="faq-tab" data-target="tab-olive">
+                            <img src="images/food.png" alt="oil and leaf">
+                            <span class="icon">Olive Oil and Olive Leaf</span> 
+                        </div>
+                        <div class="faq-tab" data-target="tab-female">
+                            <img src="images/profile.png" alt="profile">
+                            <span class="icon">Female Balance</span> 
+                        </div>
+                        <div class="faq-tab" data-target="tab-cider">
+                            <img src="images/liquid.png" alt="liquid">
+                            <span class="icon">Cider Vinegar</span> 
+                        </div>
+                        <div class="faq-tab" data-target="tab-biotin">
+                            <img src="images/health.png" alt="health">
+                            <span class="icon">Biotin Supplementation</span> 
+                        </div>
+                    </div>
+                    <div class="faq-display-side">
+                        <div class="content-box active" id="tab-multi">
+                            <img src="images/pill.png" alt="pills">
+                            <span class="icon">MultiVitamin</span>
+                            <hr>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>What are some of the differences found in the various multivitamin formulas NOW offers?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">NOW Foods offers a wide variety of multivitamin formulas designed for specific age groups, genders, and lifestyle needs, primarily focusing on differences in nutrient concentrations and specialized additives.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Why do your multi-vitamins contain such small amounts of potassium?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Based on protecting users of certain pharmaceuticals, the FDA has issued regulations that prohibit dietary supplement manufacturers from exceeding 99 mg of potassium</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Why do your multi-vitamins contain small potassium?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">FDA regulations prohibit exceeding 99 mg of potassium in supplements.</div>
+                            </div>
+                        </div>
+                        <div class="content-box" id="tab-olive">
+                            <img src="images/food.png" alt="foods">
+                            <span class="icon">Olive Oil and Olive Leaf</span>
+                            <hr>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>What is the difference between Olive Oil and Olive Leaf extract?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Olive Oil is primarily a source of healthy monounsaturated fats for heart health, while Olive Leaf extract contains high levels of Oleuropein, which focuses on immune support and antioxidant protection.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Can Olive Leaf extract help with blood pressure?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Some studies suggest that the polyphenols in olive leaf may support cardiovascular health and help maintain blood pressure levels already within the normal range.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>How should I store my Olive Oil supplements?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">To maintain potency and prevent oxidation, store them in a cool, dry, and dark place away from direct sunlight and heat.</div>
+                            </div>
+                        </div>
+                        <div class="content-box" id="tab-female">
+                            <img src="images/profile.png" alt="profile">
+                            <span class="icon">Female Balance</span>
+                            <hr>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>What are the key ingredients in Female Balance?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">It typically combines herbal extracts like Wild Yam, Vitex (Chaste Berry), and Dong Quai, which have been traditionally used to support female endocrine health.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Is this supplement suitable for women of all ages?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">It is specifically formulated for adult women experiencing hormonal shifts; however, pregnant or nursing women should always consult a doctor before use.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>When is the best time to take Female Balance?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">For best absorption and to avoid stomach upset, it is generally recommended to take the capsules with a meal twice daily.</div>
+                            </div>
+                        </div>
+                        <div class="content-box" id="tab-cider">
+                            <img src="images/liquid.png" alt="profile">
+                            <span class="icon">Cider Vinegar</span>
+                            <hr>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Why should I take Cider Vinegar in capsule form instead of liquid?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Capsules are easier on your tooth enamel (no acid contact) and provide a convenient way to get the benefits without the strong, pungent taste of liquid vinegar.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Does it help with weight management?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Apple Cider Vinegar is often used to support healthy metabolism and can help with satiety (feeling full) when combined with a healthy diet and exercise.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Will it cause stomach acidity?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">While vinegar is acidic, the capsule form is designed to be gentler. However, taking it with plenty of water and food helps minimize any discomfort.</div>
+                            </div>
+                        </div>
+                        <div class="content-box" id="tab-biotin">
+                            <img src="images/health.png" alt="profile">
+                            <span class="icon">Biotin Supplementation</span>
+                            <hr>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>What is the main benefit of Biotin?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Biotin, also known as Vitamin B7, is essential for the metabolism of amino acids and plays a critical role in strengthening hair, skin, and nails.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>How much Biotin should I take daily for hair growth?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">Most supplements offer between 1,000 mcg to 5,000 mcg. It’s best to start with a lower dose to see how your body reacts.</div>
+                            </div>
+                            <div class="q-item">
+                                <div class="q-header">
+                                    <p>Can Biotin cause skin breakouts?</p> 
+                                    <span><i class="fa fa-plus-circle" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="q-ans">In some cases, high doses of Biotin can interfere with the absorption of other B-vitamins like B5, which may lead to temporary skin issues. Drinking plenty of water can help.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--FAQs section end here-->
+        <!--Testimonials section start here-->
+        <div class="testimonial__section">
+            <div class="container">
+                <div class="testimonial-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Testimonials</h2>
+                        <p class="section-subtitle">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the.</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="testimonial-content">
+                                <div class="profile">
+                                    <img src="images/t-2.jpg" alt="profile-1">
+                                    <h3>Emaley Mcculloch</h3>
+                                    <div class="separator"></div>
+                                    <p>Founder ceo</p>
+                                </div>
+                                <div class="quote-sec">"Express delivery is an innovative service is effective logistics solution for the delivery of small cargo. This service is useful companied various effective logistics scala "</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="testimonial-content">
+                                <div class="profile">
+                                    <img src="images/t-1.jpg" alt="profile-1">
+                                    <h3>Emaley Mcculloch</h3>
+                                    <div class="separator"></div>
+                                    <p>Founder ceo</p>
+                                </div>
+                                <div class="quote-sec">"Express delivery is an innovative service is effective logistics solution for the delivery of small cargo. This service is useful companied various effective logistics scala "</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Testimonials section end here-->
+        <!--article section start here-->
+        <div id="blog" class="article-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Article</h2>
+                    <p class="section-subtitle">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the.</p>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4">
+                        <div class="blog-card">
+                            <div class="image-card">
+                                <img src="images/img2.jpg" alt="Vitamins">
+                                <span class="date-badge">May 2, 2020</span>
+                            </div>
+                            <div class="content-card">
+                                <div class="author-info">
+                                    <img src="images/tb.png" alt="tb" class="logo">
+                                    <span class="admin-text">- Admin</span>
+                                    <span class="separator"></span>
+                                    <span class="category">Vitamix</span>
+                                </div>
+                                <h3 class="blog-text">It Is Health That Is Real Wealth And Not Pieces Of Gold An..</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="blog-card">
+                            <div class="image-card">
+                                <img src="images/img1.jpg" alt="Vitamins">
+                                <span class="date-badge">May 2, 2020</span>
+                            </div>
+                            <div class="content-card">
+                                <div class="author-info">
+                                    <img src="images/tb.png" alt="tb" class="logo">
+                                    <span class="admin-text">- Admin</span>
+                                    <span class="separator"></span>
+                                    <span class="category">Pre-Workout</span>
+                                </div>
+                                <h3 class="blog-text">He Who Has Health Has Hope; And He Who Has Hope Has Everyt..</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="blog-card">
+                            <div class="image-card">
+                                <img src="images/img5.jpg" alt="Vitamins">
+                                <span class="date-badge">May 2, 2020</span>
+                            </div>
+                            <div class="content-card">
+                                <div class="author-info">
+                                    <img src="images/tb.png" alt="tb" class="logo">
+                                    <span class="admin-text">- Admin</span>
+                                    <span class="separator"></span>
+                                    <span class="category">Multivitamins</span>
+                                </div>
+                                <h3 class="blog-text">Man Needs Difficulties; They Are Necessary For Health.</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--article section end here-->
+        <!--footer section start here-->
+        <div id="contacts" class="footer-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="footer-box-1">
+                            <img src="images/logo.png" alt="logo">
+                            <p class="text">Lorem ipsum dolor sit amet, consy eetur adipisc de elit. Quisque act raqum nunc no dolor</p>
+                            <div class="social-media">
+                                <i class="fa fa-facebook" aria-hidden="true"></i>
+                                <i class="fa fa-twitter" aria-hidden="true"></i>
+                                <i class="fa fa-linkedin" aria-hidden="true"></i>
+                                <i class="fa fa-instagram" aria-hidden="true"></i>
+                                <i class="fa fa-dribbble" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="footer-box-2">
+                            <h3 class="f-title">Useful links</h3>
+                            <ul class="link">
+                                <li><a href="javascript:;">My account</a></li>
+                                <li><a href="javascript:;">Contact</a></li>
+                                <li><a href="javascript:;">Checkout</a></li>
+                                <li><a href="javascript:;">Blog</a></li>
+                                <li><a href="javascript:;">About</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="footer-box-3">
+                            <h3 class="f-title">Recent Posts</h3>
+                            <div class="post-card">
+                                <div>
+                                    <img src="images/img8.jpg" alt="">
+                                </div>
+                                <div class="post-content">
+                                    <h4>Three things in life -your health, yo..</h4>
+                                    <p>May 2, 2020</p>
+                                </div>
+                            </div>
+                            <div class="post-card">
+                                <div>
+                                    <img src="images/img5.jpg" alt="">
+                                </div>
+                                <div class="post-content">
+                                    <h4>Man needs difficulties; they are neces..</h4>
+                                    <p>May 2, 2020</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="footer-box-4">
+                            <h3 class="f-title">Company</h3>
+                            <ul class="link">
+                                <li><a href="javascript:;">About</a></li>
+                                <li><a href="javascript:;">My account</a></li>
+                                <li><a href="javascript:;">Checkout</a></li>
+                                <li><a href="javascript:;">Home</a></li>
+                                <li><a href="javascript:;">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--footer section end here-->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    <p class="copyright-text">Copyright © 2020 <span>dawa</span> All Rights Reserved.</p>
+                    <div class="patners-logo">
+                        <img src="images/footimg.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="cart-msg" class="cart-toast">Product Added to Cart!<i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+    </div>
+</section>
+</body>
+</html>
